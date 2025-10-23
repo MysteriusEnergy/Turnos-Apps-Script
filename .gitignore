@@ -1,0 +1,8 @@
+# Ignorar archivo de configuración con credenciales
+
+config.js
+
+appsscript.json
+
+.clasp.json
+
